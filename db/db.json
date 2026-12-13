@@ -1,0 +1,161 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "rahul_2006",
+      "profileImage": "src/assets/150.jpg",
+      "postImage": "src/assets/photo-1500530855697-b586d89ba3ee.jpg",
+      "location": "Chennai, India",
+      "caption": "Enjoying every moment of life ❤️✨",
+      "likes": 1250,
+      "comments": 45,
+      "time": "2 hours ago",
+      "isVerified": false
+    },
+    {
+      "id": "2",
+      "username": "travel_diaries",
+      "profileImage": "src/assets/151.jpg",
+      "postImage": "src/assets/photo-1501785888041-af3ef285b470.jpg",
+      "location": "Ooty, Tamil Nadu",
+      "caption": "Nature is the best therapy 🌿🏔️",
+      "likes": 2450,
+      "comments": 120,
+      "time": "4 hours ago",
+      "isVerified": true
+    },
+    {
+      "id": "3",
+      "username": "fitness_world",
+      "profileImage": "src/assets/152.jpg",
+      "postImage": "src/assets/photo-1534438327276-14e5300c3a48.jpg",
+      "location": "Gym",
+      "caption": "No excuses. Just hard work 💪🔥",
+      "likes": 3200,
+      "comments": 89,
+      "time": "6 hours ago",
+      "isVerified": true
+    },
+    {
+      "id": "4",
+      "username": "food_lovers",
+      "profileImage": "src/assets/153.jpg",
+      "postImage": "src/assets/photo-1517248135467-4c7edcad34c4.jpg",
+      "location": "Chennai",
+      "caption": "Good food, good mood 😋❤️",
+      "likes": 890,
+      "comments": 32,
+      "time": "8 hours ago",
+      "isVerified": false
+    },
+    {
+      "id": "5",
+      "username": "photography_world",
+      "profileImage": "src/assets/154.jpg",
+      "postImage": "src/assets/photo-1470770841072-f978cf4d019e.jpg",
+      "location": "Kodaikanal",
+      "caption": "Collect memories, not things 📸✨",
+      "likes": 5600,
+      "comments": 210,
+      "time": "1 day ago",
+      "isVerified": true
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "rahul_11",
+    "profileImage": "src/assets/151.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "2",
+      "username": "travel_diaries",
+      "profileImage": "src/assets/151.jpg"
+    },
+    {
+      "id": "3",
+      "username": "fitness_world",
+      "profileImage": "src/assets/152.jpg"
+    },
+    {
+      "id": "4",
+      "username": "food_lovers",
+      "profileImage": "src/assets/153.jpg"
+    },
+    {
+      "id": "5",
+      "username": "photography_world",
+      "profileImage": "src/assets/154.jpg"
+    },
+    {
+      "id": "6",
+      "username": "sherubhai_fitness",
+      "profileImage": "src/assets/152.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "username": "rahul_2006",
+      "profileImage": "src/assets/150.jpg",
+      "postImage": "src/assets/155.jpg"
+    },
+    {
+      "id": "2",
+      "username": "travel_diaries",
+      "profileImage": "src/assets/151.jpg",
+      "postImage": "src/assets/156.jpg"
+    },
+    {
+      "id": "3",
+      "username": "fitness_world",
+      "profileImage": "src/assets/152.jpg",
+      "postImage": "src/assets/157.jpg"
+    },
+    {
+      "id": "4",
+      "username": "food_lovers",
+      "profileImage": "src/assets/153.jpg",
+      "postImage": "src/assets/158.jpg"
+    },
+    {
+      "id": "5",
+      "username": "photography_world",
+      "profileImage": "src/assets/154.jpg",
+      "postImage": "src/assets/159.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "3",
+      "username": "fitness_world",
+      "profileImage": "src/assets/152.jpg"
+    },
+    {
+      "id": "2",
+      "username": "travel_diaries",
+      "profileImage": "src/assets/151.jpg"
+    },
+    {
+      "id": "dCRl-AOAkyw",
+      "username": "sherubhai_fitness"
+    },
+    {
+      "id": "mlspCZ6zhLY",
+      "username": "travel_diaries"
+    },
+    {
+      "id": "BGlaje1T8jU",
+      "username": "travel_diaries"
+    },
+    {
+      "id": "WCKnLtQnKKk",
+      "username": "food_lovers"
+    },
+    {
+      "id": "vkXsO7_J2Ts",
+      "username": "travel_diaries"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
